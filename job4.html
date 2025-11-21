@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>亲子故事会 · Kids Story Time</title>
+    <style>
+        /* 页面整体：背景渐变 + 居中布局 */
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background: linear-gradient(135deg, #fce9c9, #fdf7f1);
+            color: #3b3025;
+            text-align: center;
+        }
+
+        /* 主内容卡片区域 - 只修改了背景色为蜂蜜金 */
+        .page {
+            display: inline-block;
+            background-color: #FCE9C9;
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+        }
+
+        /* 群组选择器：统一标题的颜色与字间距 */
+        h1, h2, h3, h4, h5, h6 {
+            color: #5b4636;
+            letter-spacing: 1px;
+        }
+
+        /* 类选择器：居中与右对齐 */
+        .center {
+            text-align: center;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        /* ID选择器：p#intro 强调样式 */
+        p#intro {
+            font-size: 140%;
+            font-weight: bold;
+            color: #c8493b;
+        }
+
+        /* 活动介绍的普通段落：增强视觉舒适度 */
+        .intro-text {
+            line-height: 1.7;
+            letter-spacing: 0.5px;
+        }
+
+        /* 表格所在区域标题 */
+        .section-title {
+            text-align: center;
+        }
+
+        /* 表格基础样式 */
+        table {
+            width: 100%;
+            background-color: #fdf4e5;
+            font-size: 90%;
+        }
+
+        th {
+            background-color: #f2ddc2;
+            font-weight: bold;
+            text-align: left;
+            line-height: 2.2;
+        }
+
+        td {
+            line-height: 2.0;
+        }
+
+        /* 斑马纹行效果 */
+        table tr:nth-child(even) {
+            background-color: #fbf0de;
+        }
+
+        /* 鼠标移入整行高亮显示 */
+        table tr:hover {
+            background-color: #eed8be;
+        }
+
+        /* 后代选择器：div 里的 table 里的 a */
+        div table a {
+            font-weight: bold;
+            font-size: 110%;
+            color: #8b3b30;
+        }
+
+        /* 全局链接伪类样式 */
+        a:link {
+            color: #b6553b;
+            text-decoration: none;
+        }
+
+        a:visited {
+            color: #7a7b52;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #e36a4c;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: #3c4f9f;
+            text-decoration: underline;
+        }
+
+        /* 带类名的链接：重点与次要链接 */
+        a.red:link {
+            color: #e25b3d;
+        }
+
+        a.red:active {
+            color: #3046a1;
+        }
+
+        a.blue:link {
+            color: #4b7f60;
+        }
+
+        a.blue:active {
+            color: #a53aa4;
+        }
+
+        /* 段落首字放大 + 特别颜色 */
+        p::first-letter {
+            font-size: 180%;
+            color: #c45b3f;
+        }
+
+        /* div 的第一行高亮 */
+        div::first-line {
+            color: #b04832;
+            font-weight: bold;
+        }
+
+        /* 底部公告文字略小 */
+        .notice {
+            font-size: 90%;
+            line-height: 1.6;
+        }
+
+        /* 小分隔线 */
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, rgba(91,70,54,0), rgba(91,70,54,0.6), rgba(91,70,54,0));
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- 顶部标题区 -->
+    <h1 class="center">亲子故事会 · Kids Story Time</h1>
+
+    <div class="divider"></div><br>
+
+    <!-- 活动介绍区 -->
+    <div>
+        <h2 id="intro" class="center">本周主题：童话森林的奇妙冒险</h2>
+
+        <p class="intro-text">
+            亲爱的小朋友们和爸爸妈妈们，欢迎来到我们的童话森林！这里有小兔子跳跳的冒险故事，还有小熊波波的温暖友情。让我们一起在故事的海洋里畅游，感受阅读的无限乐趣！
+        </p>
+
+        <p class="intro-text">
+            本周六上午十点，城市书店儿童区将变身成为神奇的童话森林。我们准备了可爱的动物手偶、有趣的互动游戏和美味的儿童点心。爸爸妈妈可以和宝贝一起参与，创造美好的亲子时光。
+        </p>
+
+        <p id="intro">
+            温馨提醒：每个家庭可免费参与，建议3-8岁儿童参加。请提前15分钟到场，让孩子们有时间适应环境。
+        </p>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 活动报名情况表格区 -->
+    <div>
+        <h3 class="section-title">活动报名名单</h3>
+
+        <table>
+            <tr>
+                <th>编号</th>
+                <th>儿童昵称</th>
+                <th>家长姓名</th>
+                <th>联系方式</th>
+                <th>报名状态</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td><a href="https://example.com/person1">多多</a></td>
+                <td>张先生</td>
+                <td>138****0001</td>
+                <td>已确认席位</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td><a href="https://example.com/person2">球球</a></td>
+                <td>李女士</td>
+                <td>139****0002</td>
+                <td>已确认席位</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>小苹果</td>
+                <td>王先生</td>
+                <td>137****0003</td>
+                <td>待确认</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td>小星星</td>
+                <td>赵女士</td>
+                <td>136****0004</td>
+                <td>候补名单</td>
+            </tr>
+            <tr>
+                <td>05</td>
+                <td>乐乐</td>
+                <td>刘先生</td>
+                <td>135****0005</td>
+                <td>候补名单</td>
+            </tr>
+        </table>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 页面链接区 -->
+    <div class="center">
+        <p>
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a><br>
+            <a class="blue" href="job3.html">在线咨询活动详情</a>
+        </p>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 底部公告区 -->
+    <div class="notice">
+        城市书店儿童乐园地址：幸福路88号儿童区，地铁二号线"图书城站"A口出后步行三分钟。<br>
+        营业时间：工作日10:00-21:00，周末与节假日9:30-22:00。<br>
+        温馨提醒：儿童区备有婴儿车停放处、母婴室和儿童专用卫生间，让您和宝贝的到访更加便捷舒适。
+    </div>
+
+    <br>
+
+</div>
+
+</body>
+</html>
